@@ -1,0 +1,6 @@
+{
+  "name": "Red Flag — Fine Fragrance",
+  "description": "Unmistakable presence. A luxury fragrance house offering small-batch Extrait de Parfum and Eau de Parfum crafted for lasting impression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
